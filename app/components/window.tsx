@@ -27,7 +27,7 @@ export default function Window({
         index != null ? { animationDelay: `${index! * 100}ms` } : undefined
       }
     >
-      <div className="relative bg-window-gradient w-full h-full rounded-xl box-border flex flex-col">
+      <div className="relative bg-window-gradient w-full h-full rounded-[calc(0.75rem_-_1px)] box-border flex flex-col">
         {topBar && (
           <div className="appBar bg-window-topBar-gradient w-auto py-2 px-5 flex justify-between rounded-t-xl shrink-0 max-[570px]:hidden">
             <div className="title flex space-x-3 items-center">

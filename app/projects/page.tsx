@@ -82,9 +82,10 @@ export default function Projects() {
               key={i}
               index={1 + i}
               title={project.title}
+              titleImageTone={project.titleImageTone}
               description={project.description}
               imgPath={project.imgPath}
-              contentClassName="flex gap-4 max-[1570px]:flex-col max-[870px]:flex-row max-[520px]:flex-col"
+              imagePosition={project.imagePosition}
               githubHref={project.githubHref}
               demoHref={project.demoHref}
               tags={project.tags}

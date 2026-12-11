@@ -7,9 +7,12 @@ type props = {
 
 export default function Tag({ name, icon }: props) {
   return (
-    <div className="flex gap-2 items-center px-4 py-2 w-fit h-fit outline-1 outline-deep-blue rounded-sm">
+    <span
+      className="flex items-center justify-center w-6 h-6 [&>svg]:w-6 [&>svg]:h-6"
+      title={name}
+      aria-label={name}
+    >
       {icon}
-      {name}
-    </div>
+    </span>
   );
 }

@@ -1,9 +1,12 @@
-import { Database } from "@boxicons/react";
+import { Database, ExpressJs } from "@boxicons/react";
 import {
   DartOriginalIcon,
+  ExpressOriginalIcon,
   FlutterOriginalIcon,
   MongodbOriginalIcon,
   NextjsOriginalIcon,
+  NodejsOriginalIcon,
+  ReactOriginalIcon,
   TailwindcssOriginalIcon,
   TypescriptOriginalIcon,
 } from "@devicon/react";
@@ -17,22 +20,26 @@ export enum Category {
 
 export type ProjectObject = {
   title: string;
+  titleImageTone: "light" | "dark";
   description: string;
   githubHref: string;
   demoHref?: string;
   tags: string[];
   tagsIcons: ReactNode[];
   imgPath: string;
+  imagePosition?: "left" | "center";
   category: Category;
 };
 
 export const projectsDatabase = [
   {
     title: "Aplikacja fitness",
-    description: "stworzona do śledzenia treningów, planów i postępów.",
+    titleImageTone: "light",
+    description:
+      "Mobilna aplikacja stworzona we Flutterze do planowania treningów, rejestrowania serii oraz śledzenia postępów siłowych z lokalnym zapisem danych w bazie Hive.",
     githubHref: "https://github.com/M0lej/flutter_fitness_app",
     demoHref: "https://molejfitnessapp.netlify.app/",
-    imgPath: "/fitness_app.png",
+    imgPath: "/webp/fitness_app.webp",
     tags: ["Flutter", "Dart", "Hive"],
     tagsIcons: [
       <FlutterOriginalIcon size={24} />,
@@ -43,11 +50,12 @@ export const projectsDatabase = [
   },
   {
     title: "Aplikacja Pogodowa",
+    titleImageTone: "light",
     description:
-      "Mobilna aplikacja pogodowa we Flutterze prezentująca aktualną pogodę, prognozę godzinową i 7-dniową oraz szczegółowe dane pogodowe dla wybranej lokalizacji.",
+      "Mobilna aplikacja pogodowa we Flutterze prezentująca aktualne warunki, prognozę godzinową i 7-dniową.",
     githubHref: "https://github.com/M0lej/flutter_weather_app",
     demoHref: "https://molejweatherapp.netlify.app/",
-    imgPath: "/weather_app.png",
+    imgPath: "/webp/weather_app.webp",
     tags: ["Flutter", "Dart", "Hive"],
     tagsIcons: [
       <FlutterOriginalIcon size={24} />,
@@ -58,17 +66,45 @@ export const projectsDatabase = [
   },
   {
     title: "Ewaluator lekcji",
+    titleImageTone: "light",
     description:
-      "Aplikacja webowa umożliwiająca nauczycielom szybkie sprawdzenie, w jakim stopniu uczniowie rozumieją zagadnienia omawiane podczas lekcji.",
+      "Aplikacja webowa full-stack umożliwiająca nauczycielom zbieranie szybkiego feedbacku w czasie rzeczywistym i weryfikację zrozumienia materiału przez uczniów podczas zajęć.",
     githubHref: "https://github.com/M0lej/ewaluator_lekcji/",
     demoHref: "https://ewaluator-lekcji.netlify.app/",
-    imgPath: "/ewaluator.png",
+    imgPath: "/webp/ewaluator.webp",
     tags: ["Next.js", "Typescript", "MongoDB", "Tailwindcss"],
     tagsIcons: [
       <NextjsOriginalIcon size={24} />,
       <TypescriptOriginalIcon size={24} />,
       <MongodbOriginalIcon height={24} width={24} />,
       <TailwindcssOriginalIcon height={24} width={24} />,
+    ],
+    category: Category.web,
+  },
+  {
+    title: "Komunikator",
+    titleImageTone: "light",
+    description:
+      "Komunikator internetowy czasu rzeczywistego oferujący czaty w pokojach, powiadomienia o pisaniu wiadomości, statusy aktywności oraz obsługę awatarów użytkowników.",
+    githubHref: "https://github.com/M0lej/communicator",
+    demoHref: "https://communicator-molej.vercel.app",
+    imgPath: "/webp/communicator.webp",
+    imagePosition: "left",
+    tags: [
+      "React",
+      "Typescript",
+      "MongoDB",
+      "Tailwindcss",
+      "Express.js",
+      "Node.js",
+    ],
+    tagsIcons: [
+      <ReactOriginalIcon size={24} />,
+      <TypescriptOriginalIcon size={24} />,
+      <MongodbOriginalIcon height={24} width={24} />,
+      <TailwindcssOriginalIcon height={24} width={24} />,
+      <ExpressJs height={24} width={24} />,
+      <NodejsOriginalIcon size={24} />,
     ],
     category: Category.web,
   },
