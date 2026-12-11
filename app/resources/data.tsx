@@ -7,6 +7,7 @@ import {
   NextjsOriginalIcon,
   NodejsOriginalIcon,
   ReactOriginalIcon,
+  SassOriginalIcon,
   TailwindcssOriginalIcon,
   TypescriptOriginalIcon,
 } from "@devicon/react";
@@ -105,6 +106,22 @@ export const projectsDatabase = [
       <TailwindcssOriginalIcon height={24} width={24} />,
       <ExpressJs height={24} width={24} />,
       <NodejsOriginalIcon size={24} />,
+    ],
+    category: Category.web,
+  },
+  {
+    title: "Kalkulator",
+    titleImageTone: "dark",
+    description:
+      "Responsywna aplikacja kalkulatora z podstawowymi działaniami arytmetycznymi, obsługą klawiatury, animacjami i komunikatem błędu przy nieprawidłowych obliczeniach.",
+    githubHref: "https://github.com/M0lej/react-calculator",
+    demoHref: "https://react-calculator-molej.vercel.app/",
+    imgPath: "/webp/calculator.webp",
+    tags: ["React", "TypeScript", "Sass"],
+    tagsIcons: [
+      <ReactOriginalIcon key="react" size={24} />,
+      <TypescriptOriginalIcon key="typescript" size={24} />,
+      <SassOriginalIcon key="sass" size={24} />,
     ],
     category: Category.web,
   },
