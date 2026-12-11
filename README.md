@@ -1,32 +1,23 @@
-# Cześć, jestem Maksymilian 👋
+# Maksymilian Olejnik
 
-Jestem **Frontend & Mobile Developerem**. Tworzę nowoczesne, wydajne i estetyczne aplikacje webowe oraz mobilne. W swojej pracy stawiam na **czysty kod, ładny design** i ciągły rozwój umiejętności.
+Programista fullstack zainteresowany tworzeniem aplikacji webowych i mobilnych. Pracuję zarówno nad interfejsem użytkownika, jak i backendem - w tym API oraz integracją baz danych. Zależy mi na wydajnych, responsywnych rozwiązaniach i czytelnym kodzie.
 
----
+## Technologie
 
-### 🛠️ Technologie i narzędzia
+- **Frontend:** React, Next.js, JavaScript, TypeScript, HTML, CSS, Sass
+- **Backend i bazy danych:** REST API, SQL, NoSQL, MongoDB
+- **Aplikacje mobilne:** Flutter, Dart
+- **Pozostałe języki:** C#
+- **Narzędzia:** Visual Studio Code, Visual Studio, Android Studio
 
-**Frontend & Mobile:**
-`React` • `Next.js` • `Flutter` • `TypeScript` • `JavaScript` • `Tailwind CSS` • `HTML5/CSS3`
+## Projekt: Portfolio
 
-**Backend & Bazy danych:**
-`Node.js` • `REST API` • `SQL` • `MongoDB` • `Python` • `C#`
+Moja strona portfolio prezentująca projekty, umiejętności techniczne oraz podejście do projektowania UI/UX. Została zbudowana w Next.js i React z wykorzystaniem TypeScript oraz Tailwind CSS.
 
-**Narzędzia:**
-`VS Code` • `Visual Studio` • `Android Studio` • `Git`
+- **Podgląd na żywo:** [portfolio-molej.vercel.app](https://portfolio-molej.vercel.app/)
 
----
+## Kontakt
 
-### 🚀 Główny projekt: Strona Portfolio
-Moja prywatna strona wizytówkowa stworzona w celu zaprezentowania projektów, umiejętności technicznych oraz podejścia do projektowania UI/UX.
-
-* 🌐 **Zobacz na żywo:** [portfolio-maksymilian.netlify.app](https://portfolio-maksymilian.netlify.app/)
-* ⚡ **Stos technologiczny:** Next.js, React, TypeScript, Tailwind CSS
-* ✨ **Funkcje:** Pełna responsywność, czysta architektura komponentów, płynne przejścia.
-
----
-
-### 📫 Kontakt
-* 🌍 Portfolio: [portfolio-maksymilian.netlify.app](https://portfolio-maksymilian.netlify.app/)
-* 📧 Email: m.olejnik.dev@gmail.com
-* 📞 Telefon: +48 794 488 269
+- **Portfolio:** [portfolio-molej.vercel.app](https://portfolio-molej.vercel.app/)
+- **E-mail:** [m.olejnik.dev@gmail.com](mailto:m.olejnik.dev@gmail.com)
+- **Telefon:** [+48 794 488 269](tel:+48794488269)
