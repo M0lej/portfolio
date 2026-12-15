@@ -108,14 +108,7 @@ export default function CodeBoard() {
             />
             <br />
             <KeyAndValue
-              name="frameworks"
-              value={
-                <CodeBoardArray values={["React", "Next.js", "Flutter"]} />
-              }
-            />
-            <br />
-            <KeyAndValue
-              name="languages"
+              name="stack"
               value={
                 <>
                   {"{"}
@@ -125,20 +118,37 @@ export default function CodeBoard() {
                       name="web"
                       value={
                         <CodeBoardArray
-                          values={["JS", "TS", "CSS", "SASS", "HTML"]}
+                          values={[
+                            "TypeScript",
+                            "JavaScript",
+                            "React",
+                            "Next.js",
+                            "Tailwind CSS",
+                            "HTML",
+                            "CSS/SASS",
+                          ]}
                         />
                       }
                     />
                     <br />
                     <KeyAndValue
-                      name="software"
-                      value={<CodeBoardArray values={["Dart", "C#"]} />}
+                      name="backend"
+                      value={
+                        <CodeBoardArray
+                          values={["Node.js", "Express.js", "REST API"]}
+                        />
+                      }
                     />
                     <br />
                     <KeyAndValue
-                      name="databases"
+                      name="mobile"
+                      value={<CodeBoardArray values={["Flutter", "Dart"]} />}
+                    />
+                    <br />
+                    <KeyAndValue
+                      name="languages"
                       value={
-                        <CodeBoardArray values={["SQL", "NoSQl", "REST"]} />
+                        <CodeBoardArray values={["C#", "C", "C++", "SQL"]} />
                       }
                     />
                   </CodeSpacer>
@@ -149,17 +159,13 @@ export default function CodeBoard() {
             />
             <br />
             <KeyAndValue
-              name="editors_and_tools"
-              value={
-                <CodeBoardArray
-                  values={[
-                    "VS Code",
-                    "Visual Studio",
-                    "Android Studio",
-                    "MongoDB",
-                  ]}
-                />
-              }
+              name="databases"
+              value={<CodeBoardArray values={["MongoDB", "SQL"]} />}
+            />
+            <br />
+            <KeyAndValue
+              name="tools"
+              value={<CodeBoardArray values={["Git", "GitHub"]} />}
             />
           </CodeSpacer>
           <br />

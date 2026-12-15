@@ -10,7 +10,6 @@ export async function sendEmail(formData: FormData) {
 
   if (!email || !subject || !message) {
     console.error("All fields need to be filled");
-    console.log(email, subject, message);
     return {
       success: false,
     };

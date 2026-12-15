@@ -3,6 +3,7 @@ import {
   CodeAlt,
   Database,
   Education,
+  ExpressJs,
   Frame,
   Github,
   GlobeAlt2,
@@ -15,21 +16,25 @@ import {
 } from "@boxicons/react";
 import Window from "../components/window";
 import {
-  AndroidstudioOriginalIcon,
+  COriginalIcon,
   CsharpOriginalIcon,
+  CplusplusOriginalIcon,
   Css3OriginalIcon,
   DartOriginalIcon,
+  ExpressOriginalIcon,
   FlutterOriginalIcon,
+  GithubOriginalIcon,
+  GitOriginalIcon,
   Html5OriginalIcon,
   JavascriptOriginalIcon,
   MongodbOriginalIcon,
   NextjsPlainIcon,
-  PythonOriginalIcon,
+  NodejsOriginalIcon,
   ReactOriginalIcon,
   SassOriginalIcon,
+  SocketioOriginalIcon,
+  TailwindcssOriginalIcon,
   TypescriptOriginalIcon,
-  VisualstudioOriginalIcon,
-  VscodeOriginalIcon,
 } from "@devicon/react";
 import TextWithIcon from "../components/text-with-icon";
 import Image from "next/image";
@@ -289,33 +294,28 @@ export default function About() {
         />
       </div>
       <Window
-        topBar={false}
-        contentClassName="grid grid-cols-2 min-[570px]:grid-cols-4 grid-rows-min gap-4"
-        className="
-          max-[570px]:row-start-4
-          min-[1624px]:row-start-1
-        "
+        title="Narzędzia"
+        icon={<Frame />}
+        contentClassName="grid grid-cols-2 gap-4"
+        className="min-[1624px]:row-start-1 max-[570px]:col-span-2"
         index={2}
       >
-        <TextWithIcon label="VS Code" icon={<VscodeOriginalIcon size={32} />} />
+        <TextWithIcon label="Git" icon={<GitOriginalIcon size={32} />} />
         <TextWithIcon
-          label="Visual Studio"
-          icon={<VisualstudioOriginalIcon size={32} />}
-        />
-        <TextWithIcon
-          label="Android Studio"
-          icon={<AndroidstudioOriginalIcon size={32} />}
-        />
-        <TextWithIcon
-          label="MongoDB"
-          icon={<MongodbOriginalIcon size={32} />}
+          label="GitHub"
+          icon={
+            <div className="relative size-8">
+              <div className="absolute inset-0.75 rounded-full bg-white -translate-0.5" />
+              <GithubOriginalIcon size={32} className="relative z-10" />
+            </div>
+          }
         />
       </Window>
       <Window
+        title="Frontend"
         icon={<Frame />}
-        contentClassName="grid grid-cols-2 min-[570px]:grid-cols-4 gap-6"
-        className="max-[570px]:row-start-4"
-        topBar={false}
+        contentClassName="grid grid-cols-4 gap-6 max-[370px]:grid-cols-2"
+        className="max-[570px]:col-span-2"
         index={3}
       >
         <TextWithIcon label="React" icon={<ReactOriginalIcon size={32} />} />
@@ -329,27 +329,66 @@ export default function About() {
           }
         />
         <TextWithIcon
-          label="Flutter"
-          icon={<FlutterOriginalIcon size={32} />}
+          label="TypeScript"
+          icon={<TypescriptOriginalIcon size={32} />}
         />
         <TextWithIcon
-          label="REST"
-          icon={<Database size="md" className="fill-yellow-400" />}
+          label="JavaScript"
+          icon={<JavascriptOriginalIcon size={32} />}
+        />
+        <TextWithIcon
+          label="Tailwind CSS"
+          icon={<TailwindcssOriginalIcon size={32} />}
+        />
+        <TextWithIcon label="HTML" icon={<Html5OriginalIcon size={32} />} />
+        <TextWithIcon label="CSS" icon={<Css3OriginalIcon size={32} />} />
+        <TextWithIcon label="Sass" icon={<SassOriginalIcon size={32} />} />
+      </Window>
+      <Window
+        title="Backend i bazy danych"
+        icon={<Database />}
+        contentClassName="grid grid-cols-3 gap-6 max-[370px]:grid-cols-2"
+        className="max-[570px]:col-span-2"
+        index={4}
+      >
+        <TextWithIcon label="Node.js" icon={<NodejsOriginalIcon size={32} />} />
+        <TextWithIcon
+          label="Express.js"
+          icon={<ExpressJs height={32} width={32} />}
+        />
+        <TextWithIcon
+          label="REST API"
+          icon={<Database height={32} width={32} className="fill-yellow-400" />}
+        />
+        <TextWithIcon
+          label="MongoDB"
+          icon={<MongodbOriginalIcon size={32} />}
+        />
+        <TextWithIcon
+          label="SQL"
+          icon={<Database height={32} width={32} className="fill-yellow-400" />}
         />
       </Window>
       <Window
-        icon={<CodeAlt />}
-        contentClassName="grid grid-cols-4 gap-4 h-fit min-[560px]:grid-cols-6 min-[860px]:grid-cols-10 min-[1624px]:grid-cols-5"
-        className="
-          max-[1624px]:row-start-2
-          max-[1624px]:col-span-2
-          max-[920px]:row-start-3
-          max-[570px]:row-start-5
-          "
-        topBar={false}
-        index={4}
+        title="Mobilne"
+        icon={<Mobile />}
+        contentClassName="grid grid-cols-2 gap-4"
+        className="max-[570px]:col-span-2"
+        index={5}
       >
+        <TextWithIcon
+          label="Flutter"
+          icon={<FlutterOriginalIcon size={32} />}
+        />
         <TextWithIcon label="Dart" icon={<DartOriginalIcon size={32} />} />
+      </Window>
+      <Window
+        title="Języki"
+        icon={<CodeAlt />}
+        contentClassName="grid grid-cols-4 gap-4 max-[370px]:grid-cols-2"
+        className="max-[570px]:col-span-2"
+        index={6}
+      >
         <TextWithIcon
           label="C#"
           icon={
@@ -359,24 +398,11 @@ export default function About() {
             </div>
           }
         />
-        <TextWithIcon
-          label="Javascript"
-          icon={<JavascriptOriginalIcon size={32} />}
-        />
-        <TextWithIcon
-          label="Typescript"
-          icon={<TypescriptOriginalIcon size={32} />}
-        />
-        <TextWithIcon label="CSS" icon={<Css3OriginalIcon size={32} />} />
-        <TextWithIcon label="Sass" icon={<SassOriginalIcon size={32} />} />
-        <TextWithIcon label="HTML" icon={<Html5OriginalIcon size={32} />} />
+        <TextWithIcon label="C" icon={<COriginalIcon size={32} />} />
+        <TextWithIcon label="C++" icon={<CplusplusOriginalIcon size={32} />} />
         <TextWithIcon
           label="SQL"
           icon={<Database height={32} width={32} className="fill-yellow-400" />}
-        />
-        <TextWithIcon
-          label="NoSQL"
-          icon={<Database height={32} width={32} className="fill-orange-400" />}
         />
       </Window>
     </div>
