@@ -4,7 +4,6 @@ import {
   Database,
   Education,
   ExpressJs,
-  Frame,
   Github,
   GlobeAlt2,
   Linkedin,
@@ -16,12 +15,9 @@ import {
 } from "@boxicons/react";
 import Window from "../components/window";
 import {
-  COriginalIcon,
   CsharpOriginalIcon,
-  CplusplusOriginalIcon,
   Css3OriginalIcon,
   DartOriginalIcon,
-  ExpressOriginalIcon,
   FlutterOriginalIcon,
   GithubOriginalIcon,
   GitOriginalIcon,
@@ -32,9 +28,9 @@ import {
   NodejsOriginalIcon,
   ReactOriginalIcon,
   SassOriginalIcon,
-  SocketioOriginalIcon,
   TailwindcssOriginalIcon,
   TypescriptOriginalIcon,
+  PostgresqlOriginalIcon,
 } from "@devicon/react";
 import TextWithIcon from "../components/text-with-icon";
 import Image from "next/image";
@@ -60,6 +56,7 @@ export default function About() {
       grid-cols-[minmax(0,0.4fr)_1fr] 
       grid-rows-auto 
       max-[1624px]:grid-cols-2
+      max-[570px]:grid-cols-[repeat(2,minmax(0,1fr))]
       max-[1624px]:grid-rows-[1fr_auto_auto]
       max-[920px]:grid-rows-[1fr_auto_auto_auto]
       max-[570px]:grid-rows-[1fr_auto_auto_auto_auto]
@@ -81,11 +78,10 @@ export default function About() {
           max-[460px]:content-center
           max-[460px]:justify-items-center
           gap-10
-
           "
         className="
           min-[1625px]:row-span-3 
-          h-full 
+          h-fit
           self-start
           max-[1624px]:row-start-1
           max-[1624px]:col-span-2
@@ -185,7 +181,7 @@ export default function About() {
           </div>
           <div className="text-center">
             <h1 className="font-bold text-3xl">Maksymilian</h1>
-            <p className="text-purple-400">Frontend developer</p>
+            <p className="text-purple-400">Fullstack developer</p>
           </div>
 
           <div className="relative w-full h-0.5 bg-about-me-divider-gradient-horizontal bg-center max-[460px]:hidden" />
@@ -294,116 +290,121 @@ export default function About() {
         />
       </div>
       <Window
-        title="Narzędzia"
-        icon={<Frame />}
-        contentClassName="grid grid-cols-2 gap-4"
-        className="min-[1624px]:row-start-1 max-[570px]:col-span-2"
+        title="Stack technologiczny"
+        icon={<CodeAlt />}
+        contentClassName="grid min-w-0 grid-cols-1 gap-4"
+        className="w-full min-w-0 min-[1625px]:row-start-1 max-[1624px]:col-span-2"
         index={2}
       >
-        <TextWithIcon label="Git" icon={<GitOriginalIcon size={32} />} />
-        <TextWithIcon
-          label="GitHub"
-          icon={
-            <div className="relative size-8">
-              <div className="absolute inset-0.75 rounded-full bg-white -translate-0.5" />
-              <GithubOriginalIcon size={32} className="relative z-10" />
-            </div>
-          }
-        />
-      </Window>
-      <Window
-        title="Frontend"
-        icon={<Frame />}
-        contentClassName="grid grid-cols-4 gap-6 max-[370px]:grid-cols-2"
-        className="max-[570px]:col-span-2"
-        index={3}
-      >
-        <TextWithIcon label="React" icon={<ReactOriginalIcon size={32} />} />
-        <TextWithIcon
-          label="Next.js"
-          icon={
-            <div className="relative size-8">
-              <div className="absolute inset-0.75 rounded-full bg-white -translate-0.5" />
-              <NextjsPlainIcon size={32} className="relative z-10" />
-            </div>
-          }
-        />
-        <TextWithIcon
-          label="TypeScript"
-          icon={<TypescriptOriginalIcon size={32} />}
-        />
-        <TextWithIcon
-          label="JavaScript"
-          icon={<JavascriptOriginalIcon size={32} />}
-        />
-        <TextWithIcon
-          label="Tailwind CSS"
-          icon={<TailwindcssOriginalIcon size={32} />}
-        />
-        <TextWithIcon label="HTML" icon={<Html5OriginalIcon size={32} />} />
-        <TextWithIcon label="CSS" icon={<Css3OriginalIcon size={32} />} />
-        <TextWithIcon label="Sass" icon={<SassOriginalIcon size={32} />} />
-      </Window>
-      <Window
-        title="Backend i bazy danych"
-        icon={<Database />}
-        contentClassName="grid grid-cols-3 gap-6 max-[370px]:grid-cols-2"
-        className="max-[570px]:col-span-2"
-        index={4}
-      >
-        <TextWithIcon label="Node.js" icon={<NodejsOriginalIcon size={32} />} />
-        <TextWithIcon
-          label="Express.js"
-          icon={<ExpressJs height={32} width={32} />}
-        />
-        <TextWithIcon
-          label="REST API"
-          icon={<Database height={32} width={32} className="fill-yellow-400" />}
-        />
-        <TextWithIcon
-          label="MongoDB"
-          icon={<MongodbOriginalIcon size={32} />}
-        />
-        <TextWithIcon
-          label="SQL"
-          icon={<Database height={32} width={32} className="fill-yellow-400" />}
-        />
-      </Window>
-      <Window
-        title="Mobilne"
-        icon={<Mobile />}
-        contentClassName="grid grid-cols-2 gap-4"
-        className="max-[570px]:col-span-2"
-        index={5}
-      >
-        <TextWithIcon
-          label="Flutter"
-          icon={<FlutterOriginalIcon size={32} />}
-        />
-        <TextWithIcon label="Dart" icon={<DartOriginalIcon size={32} />} />
-      </Window>
-      <Window
-        title="Języki"
-        icon={<CodeAlt />}
-        contentClassName="grid grid-cols-4 gap-4 max-[370px]:grid-cols-2"
-        className="max-[570px]:col-span-2"
-        index={6}
-      >
-        <TextWithIcon
-          label="C#"
-          icon={
-            <div className="relative size-8">
-              <div className="absolute inset-0.75 rounded-full bg-white -translate-0.5" />
-              <CsharpOriginalIcon size={32} className="relative z-10" />
-            </div>
-          }
-        />
-        <TextWithIcon label="C" icon={<COriginalIcon size={32} />} />
-        <TextWithIcon label="C++" icon={<CplusplusOriginalIcon size={32} />} />
-        <TextWithIcon
-          label="SQL"
-          icon={<Database height={32} width={32} className="fill-yellow-400" />}
-        />
+        <section className="min-w-0 rounded-lg border border-code-board-outline p-4">
+          <h2 className="mb-4 border-b border-code-board-outline/70 pb-2 text-sm font-semibold text-deep-blue">
+            Języki
+          </h2>
+          <div className="grid min-w-0 grid-cols-[repeat(auto-fit,minmax(min(100%,6rem),1fr))] gap-4">
+            <TextWithIcon
+              label="TypeScript"
+              icon={<TypescriptOriginalIcon size={32} />}
+            />
+            <TextWithIcon
+              label="JavaScript"
+              icon={<JavascriptOriginalIcon size={32} />}
+            />
+            <TextWithIcon
+              label="C#"
+              icon={
+                <div className="relative size-8">
+                  <div className="absolute inset-0.75 rounded-full bg-white -translate-0.5" />
+                  <CsharpOriginalIcon size={32} className="relative z-10" />
+                </div>
+              }
+            />
+            <TextWithIcon label="Dart" icon={<DartOriginalIcon size={32} />} />
+          </div>
+        </section>
+        <section className="min-w-0 rounded-lg border border-code-board-outline p-4">
+          <h2 className="mb-4 border-b border-code-board-outline/70 pb-2 text-sm font-semibold text-deep-blue">
+            Frontend
+          </h2>
+          <div className="grid min-w-0 grid-cols-[repeat(auto-fit,minmax(min(100%,6rem),1fr))] gap-4">
+            <TextWithIcon
+              label="React"
+              icon={<ReactOriginalIcon size={32} />}
+            />
+            <TextWithIcon
+              label="Next.js"
+              icon={
+                <div className="relative size-8">
+                  <div className="absolute inset-0.75 rounded-full bg-white -translate-0.5" />
+                  <NextjsPlainIcon size={32} className="relative z-10" />
+                </div>
+              }
+            />
+            <TextWithIcon
+              label="Tailwind CSS"
+              icon={<TailwindcssOriginalIcon size={32} />}
+            />
+            <TextWithIcon label="HTML" icon={<Html5OriginalIcon size={32} />} />
+            <TextWithIcon label="CSS" icon={<Css3OriginalIcon size={32} />} />
+            <TextWithIcon label="Sass" icon={<SassOriginalIcon size={32} />} />
+          </div>
+        </section>
+        <section className="min-w-0 rounded-lg border border-code-board-outline p-4">
+          <h2 className="mb-4 border-b border-code-board-outline/70 pb-2 text-sm font-semibold text-deep-blue">
+            Backend i bazy danych
+          </h2>
+          <div className="grid min-w-0 grid-cols-[repeat(auto-fit,minmax(min(100%,6rem),1fr))] gap-4">
+            <TextWithIcon
+              label="Node.js"
+              icon={<NodejsOriginalIcon size={32} />}
+            />
+            <TextWithIcon
+              label="Express.js"
+              icon={<ExpressJs height={32} width={32} />}
+            />
+            <TextWithIcon
+              label="REST API"
+              icon={
+                <Database height={32} width={32} className="fill-yellow-400" />
+              }
+            />
+            <TextWithIcon
+              label="MongoDB"
+              icon={<MongodbOriginalIcon size={32} />}
+            />
+            <TextWithIcon
+              label="PostgreSQL"
+              icon={<PostgresqlOriginalIcon size={32} />}
+            />
+          </div>
+        </section>
+        <section className="min-w-0 rounded-lg border border-code-board-outline p-4">
+          <h2 className="mb-4 border-b border-code-board-outline/70 pb-2 text-sm font-semibold text-deep-blue">
+            Mobilne
+          </h2>
+          <div className="grid min-w-0 grid-cols-[repeat(auto-fit,minmax(min(100%,6rem),1fr))] gap-4">
+            <TextWithIcon
+              label="Flutter"
+              icon={<FlutterOriginalIcon size={32} />}
+            />
+          </div>
+        </section>
+        <section className="min-w-0 rounded-lg border border-code-board-outline p-4">
+          <h2 className="mb-4 border-b border-code-board-outline/70 pb-2 text-sm font-semibold text-deep-blue">
+            Narzędzia
+          </h2>
+          <div className="grid min-w-0 grid-cols-[repeat(auto-fit,minmax(min(100%,6rem),1fr))] gap-4">
+            <TextWithIcon label="Git" icon={<GitOriginalIcon size={32} />} />
+            <TextWithIcon
+              label="GitHub"
+              icon={
+                <div className="relative size-8">
+                  <div className="absolute inset-0.75 rounded-full bg-white -translate-0.5" />
+                  <GithubOriginalIcon size={32} className="relative z-10" />
+                </div>
+              }
+            />
+          </div>
+        </section>
       </Window>
     </div>
   );

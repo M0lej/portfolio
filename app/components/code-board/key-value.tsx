@@ -11,7 +11,7 @@ export default function KeyAndValue({ name, value }: props) {
     <span>
       <span className="text-purple-300">{name}</span>
       {":   "}
-      {value}
+      {value},
     </span>
   );
 }

@@ -26,7 +26,7 @@ export function CodeSpacer({
 }
 
 export default function CodeBoard() {
-  const linesCount = 12;
+  const linesCount = 13;
   return (
     <div
       className="
@@ -115,57 +115,64 @@ export default function CodeBoard() {
                   <br />
                   <CodeSpacer n={4}>
                     <KeyAndValue
-                      name="web"
+                      name="languages"
                       value={
                         <CodeBoardArray
                           values={[
                             "TypeScript",
                             "JavaScript",
-                            "React",
-                            "Next.js",
-                            "Tailwind CSS",
-                            "HTML",
-                            "CSS/SASS",
+                            "C#",
+                            "Dart",
                           ]}
                         />
                       }
                     />
                     <br />
                     <KeyAndValue
-                      name="backend"
+                      name="frontend"
                       value={
                         <CodeBoardArray
-                          values={["Node.js", "Express.js", "REST API"]}
+                          values={[
+                            "React",
+                            "Next.js",
+                            "Tailwind CSS",
+                            "HTML",
+                            "CSS",
+                            "Sass",
+                          ]}
+                        />
+                      }
+                    />
+                    <br />
+                    <KeyAndValue
+                      name="backendAndDatabases"
+                      value={
+                        <CodeBoardArray
+                          values={[
+                            "Node.js",
+                            "Express.js",
+                            "REST API",
+                            "MongoDB",
+                            "PostgreSQL",
+                          ]}
                         />
                       }
                     />
                     <br />
                     <KeyAndValue
                       name="mobile"
-                      value={<CodeBoardArray values={["Flutter", "Dart"]} />}
+                      value={<CodeBoardArray values={["Flutter"]} />}
                     />
                     <br />
                     <KeyAndValue
-                      name="languages"
-                      value={
-                        <CodeBoardArray values={["C#", "C", "C++", "SQL"]} />
-                      }
+                      name="tools"
+                      value={<CodeBoardArray values={["Git", "GitHub"]} />}
                     />
                   </CodeSpacer>
                   <br />
-                  <CodeSpacer n={2}>{"},"}</CodeSpacer>
+                  <CodeSpacer n={2}>{"}"}</CodeSpacer>
                 </>
               }
-            />
-            <br />
-            <KeyAndValue
-              name="databases"
-              value={<CodeBoardArray values={["MongoDB", "SQL"]} />}
-            />
-            <br />
-            <KeyAndValue
-              name="tools"
-              value={<CodeBoardArray values={["Git", "GitHub"]} />}
             />
           </CodeSpacer>
           <br />
